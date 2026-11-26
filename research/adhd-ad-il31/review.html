@@ -1,0 +1,842 @@
+<title>IL-31・アトピー・発達障害</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@500;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>/* Layout: single reading column (~42em) with masthead; tables scroll inside their own box */
+:root{
+  --bg:#f6f8f7; --surface:#ffffff; --fg:#1d2624; --muted:#56635f; --rule:#d5dedb;
+  --accent:#0f6e66; --accent-soft:#e2f0ed; --warn:#9a4a12; --code:#eef2f1;
+  --f-display:"Zen Kaku Gothic New","Hiragino Sans","Noto Sans JP",system-ui,sans-serif;
+  --f-body:"Noto Sans JP","Hiragino Sans","Yu Gothic",system-ui,sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,Menlo,monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#111816; --surface:#18211f; --fg:#e3ebe8; --muted:#9aaaa5; --rule:#2c3936;
+  --accent:#5cc4b8; --accent-soft:#1b3330; --warn:#e7a36d; --code:#1f2a28; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#111816; --surface:#18211f; --fg:#e3ebe8; --muted:#9aaaa5; --rule:#2c3936;
+  --accent:#5cc4b8; --accent-soft:#1b3330; --warn:#e7a36d; --code:#1f2a28; color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font-family:var(--f-body);font-size:16px;line-height:1.8}
+.wrap{max-width:52rem;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:2.5rem 4rem}
+.mast{border-bottom:2px solid var(--fg);padding-bottom:1.75rem;margin-bottom:2rem;display:grid;gap:.9rem}
+.eyebrow{margin:0;font-family:var(--f-mono);font-size:.78rem;letter-spacing:.06em;color:var(--accent)}
+h1{font-family:var(--f-display);font-size:clamp(1.6rem,4.2vw,2.3rem);line-height:1.35;margin:0;text-wrap:balance}
+.lede{margin:0;font-size:1.05rem;max-width:40em}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(10rem,1fr));gap:0;margin:.4rem 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.facts div{padding:.7rem .9rem .7rem 0}
+.facts dt{font-size:.76rem;color:var(--muted);letter-spacing:.04em}
+.facts dd{margin:0;font-family:var(--f-mono);font-size:1.35rem;font-weight:500;font-variant-numeric:tabular-nums;color:var(--accent)}
+.note{margin:0;font-size:.84rem;color:var(--muted)}
+.doc{min-width:0}
+.doc h2{font-family:var(--f-display);font-size:1.4rem;margin:2.8rem 0 .8rem;padding-top:.6rem;border-top:1px solid var(--rule);text-wrap:balance}
+.doc h3{font-family:var(--f-display);font-size:1.1rem;margin:2rem 0 .6rem;color:var(--accent)}
+.doc p,.doc li{max-width:42em}
+.doc ol,.doc ul{padding-left:1.4em}
+.doc li{margin:.35rem 0}
+.doc strong{font-weight:700;background:linear-gradient(transparent 62%,var(--accent-soft) 62%)}
+.doc hr{display:none}
+.doc a{color:var(--accent);text-underline-offset:2px;word-break:break-word}
+.doc a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.doc code{font-family:var(--f-mono);font-size:.86em;background:var(--code);padding:.05em .35em;border-radius:3px}
+.doc pre{background:var(--surface);border:1px solid var(--rule);border-radius:6px;padding:1rem;overflow-x:auto;font-size:.8rem;line-height:1.6}
+.doc pre code{background:none;padding:0;font-size:inherit;white-space:pre}
+.tw{overflow-x:auto;margin:1rem 0;border:1px solid var(--rule);border-radius:6px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:36rem;font-size:.88rem;line-height:1.6}
+th,td{text-align:left;vertical-align:top;padding:.55rem .75rem;border-bottom:1px solid var(--rule)}
+th{font-size:.78rem;letter-spacing:.04em;color:var(--muted);font-weight:500;background:var(--code)}
+tr:last-child td{border-bottom:0}
+sup a,.footnote-ref{font-family:var(--f-mono);font-size:.72rem;text-decoration:none}
+.footnote{margin-top:2rem;font-size:.86rem;line-height:1.7}
+.footnote hr{display:block;border:0;border-top:1px solid var(--rule)}
+.footnote ol{padding-left:1.8em}
+.footnote li{margin:.6rem 0;max-width:none}
+.footnote li:target{background:var(--accent-soft);border-radius:4px}
+.footnote-backref{text-decoration:none;margin-left:.3em}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+</style>
+<div class="wrap">
+<header class="mast">
+  <p class="eyebrow">文献レビュー · PubMed 抄録ベース · 2026-11-26</p>
+  <h1>発達障害（ADHD・ASD）× アトピー性皮膚炎 × IL-31</h1>
+  <p class="lede">IL-31とADHDを直接結びつけたヒトの研究は、まだありません。今わかっているのは、ADとADHDの疫学的な関連、睡眠を介した経路を示唆する結果、そしてIL-31がかゆみと睡眠に関わることです。いずれも間接的な証拠で、反証も含まれます。</p>
+  <dl class="facts">
+    <div><dt>AD → ADHD のOR</dt><dd>1.28–1.56</dd></div>
+    <div><dt>IL-31 × ADHD の原著</dt><dd>0 件</dd></div>
+    <div><dt>照合した引用</dt><dd>53 件</dd></div>
+  </dl>
+  <p class="note">記述は抄録に基づきます。医療上の判断には原著を確認してください。引用はすべて PubMed／Crossref で照合済みで、敵対的レビューを反映した改訂版です。</p>
+</header>
+<main class="doc">
+<h2>1. 要点（結論）</h2>
+<ol>
+<li>
+<p><strong>IL-31とADHDを直接結びつけた原著論文は、PubMedの抄録レベルでは見つかりませんでした。</strong></p>
+<ul>
+<li>PubMedで <code>IL-31 AND ADHD</code> と検索すると2件ヒットしますが、どちらも直接の研究ではありません。1件はADの系統的レビューを集めた総説、もう1件は結節性痒疹の症例報告です。</li>
+<li>ADHD患者のサイトカインを測った研究<sup id="fnref2-chang2022"><a class="footnote-ref" href="#fn-chang2022">47</a></sup>はありますが、測定項目にIL-31は含まれていません。</li>
+<li>ただし、マルチプレックス測定の結果が本文にしか載っていない論文は、この検索では拾えません。</li>
+</ul>
+</li>
+<li>
+<p><strong>ADとADHDの関連は、疫学研究で繰り返し確認されています。</strong></p>
+<ul>
+<li>メタ解析では、AD患者がADHDを持つオッズ比（OR）は <strong>1.28〜1.56</strong> でした<sup id="fnref-schmitt2013"><a class="footnote-ref" href="#fn-schmitt2013">6</a></sup><sup id="fnref-schans2017"><a class="footnote-ref" href="#fn-schans2017">8</a></sup><sup id="fnref-xie2019"><a class="footnote-ref" href="#fn-xie2019">10</a></sup><sup id="fnref-cheng2024"><a class="footnote-ref" href="#fn-cheng2024">11</a></sup><sup id="fnref2-wang2025"><a class="footnote-ref" href="#fn-wang2025">12</a></sup><sup id="fnref-wang2026"><a class="footnote-ref" href="#fn-wang2026">13</a></sup>。</li>
+<li>逆方向（ADHD児にADが多い）の関連も報告されています<sup id="fnref-miyazaki2017"><a class="footnote-ref" href="#fn-miyazaki2017">9</a></sup><sup id="fnref3-wang2025"><a class="footnote-ref" href="#fn-wang2025">12</a></sup>。</li>
+<li>ただし、すべて観察研究です。異質性と検出バイアスがあります。</li>
+</ul>
+</li>
+<li>
+<p><strong>睡眠障害とADの重症度がある群ほど、関連が強くなります。</strong></p>
+<ul>
+<li>睡眠障害がある群では関連がより強くなる、という効果修飾が報告されています<sup id="fnref2-romanos2010"><a class="footnote-ref" href="#fn-romanos2010">3</a></sup><sup id="fnref2-strom2016"><a class="footnote-ref" href="#fn-strom2016">7</a></sup>。</li>
+<li>横断研究で、睡眠を介した媒介と矛盾しない結果も出ています<sup id="fnref2-camfferman2010"><a class="footnote-ref" href="#fn-camfferman2010">17</a></sup>。</li>
+<li>一方で反証もあります。睡眠に大きな影響が出ている思春期ADでも、客観的な注意検査は正常でした<sup id="fnref3-paller2024"><a class="footnote-ref" href="#fn-paller2024">15</a></sup>。また、かゆみや睡眠の自己評価はADHD症状と関連しませんでした<sup id="fnref3-schmitt2018"><a class="footnote-ref" href="#fn-schmitt2018">14</a></sup>。</li>
+</ul>
+</li>
+<li>
+<p><strong>IL-31は、ADと「かゆみ・睡眠」を結ぶ候補分子です。ただし、ヒトでの根拠は限られています。</strong></p>
+<ul>
+<li>IL-31は主にTh2細胞が作り、知覚神経のIL-31RAを介してかゆみを起こします<sup id="fnref-dillon2004"><a class="footnote-ref" href="#fn-dillon2004">20</a></sup><sup id="fnref-cevikbas2014"><a class="footnote-ref" href="#fn-cevikbas2014">23</a></sup>。</li>
+<li>小児AD（外因性60人）では、血清IL-31が重症度・不眠と相関しました。一方、かゆみの強さとは相関しませんでした<sup id="fnref-raap2012"><a class="footnote-ref" href="#fn-raap2012">22</a></sup>。</li>
+<li>抗IL-31RA抗体ネモリズマブは、睡眠指標も改善しました<sup id="fnref-kabashima2018"><a class="footnote-ref" href="#fn-kabashima2018">48</a></sup><sup id="fnref-kabashima2020"><a class="footnote-ref" href="#fn-kabashima2020">31</a></sup><sup id="fnref-silverberg2024"><a class="footnote-ref" href="#fn-silverberg2024">32</a></sup>。</li>
+</ul>
+</li>
+<li>
+<p><strong>現在の根拠で言えるのは、「IL-31 → かゆみ・皮膚炎 → 睡眠障害 → 注意・行動の問題」という間接的な経路が「ありうる」ところまでです。</strong></p>
+<ul>
+<li>この経路の各段階には、反証や結果の不一致があります。</li>
+<li>経路全体を一つの研究で検証した例はありません。</li>
+</ul>
+</li>
+<li>
+<p><strong>ASDとIL-31の結果は、研究によって矛盾しています。</strong></p>
+<ul>
+<li>ASD児の末梢血単核球でIL-31の発現が上昇していた、という横断研究があります<sup id="fnref2-ahmad2020"><a class="footnote-ref" href="#fn-ahmad2020">36</a></sup>。</li>
+<li>一方で、ASD児の血清IL-31は対照群と差がなかった、という研究もあります<sup id="fnref2-tsilioni2015"><a class="footnote-ref" href="#fn-tsilioni2015">52</a></sup>。</li>
+<li>どちらの研究も、AD合併の有無を抄録に書いていません。</li>
+</ul>
+</li>
+<li>
+<p><strong>因果関係は分かっていません。</strong></p>
+<ul>
+<li>メンデルランダム化（MR）研究の多くは、AD → ADHD の因果を支持していません<sup id="fnref2-ng2023"><a class="footnote-ref" href="#fn-ng2023">41</a></sup><sup id="fnref2-wu2025"><a class="footnote-ref" href="#fn-wu2025">43</a></sup><sup id="fnref2-antonatos2025"><a class="footnote-ref" href="#fn-antonatos2025">44</a></sup>。</li>
+<li>Cao 2024<sup id="fnref2-cao2024"><a class="footnote-ref" href="#fn-cao2024">42</a></sup>では、ADHD → AD の方向が強く出ました。逆因果に左右されないと判断されたのは AD → ASD だけでした。</li>
+</ul>
+</li>
+</ol>
+<hr />
+<h2>2. 検索方法</h2>
+<p>PubMedで以下の検索式を使いました（2026-11-26 実行）。その後、敵対的レビューで追加の検索を行っています。</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>検索式（要約）</th>
+<th>ヒット数</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>(IL-31 OR interleukin-31 OR IL31) AND (ADHD OR attention deficit OR autism OR neurodevelopmental OR developmental disorder)</td>
+<td>6</td>
+</tr>
+<tr>
+<td>2</td>
+<td>(IL-31 …) AND (ADHD OR attention-deficit OR hyperactivity)</td>
+<td>2（総説1件、結節性痒疹の症例報告1件）</td>
+</tr>
+<tr>
+<td>3</td>
+<td>(atopic dermatitis OR eczema) AND ADHD AND (itch OR pruritus OR sleep) AND (IL-31 OR cytokine OR inflammation OR mechanism)</td>
+<td>20</td>
+</tr>
+<tr>
+<td>4</td>
+<td>(atopic dermatitis OR eczema) AND ADHD AND (meta-analysis OR systematic review)</td>
+<td>約20</td>
+</tr>
+<tr>
+<td>5</td>
+<td>(atopic dermatitis OR eczema) AND (ADHD OR autism) AND mendelian randomization</td>
+<td>8</td>
+</tr>
+<tr>
+<td>6</td>
+<td>nemolizumab AND (sleep OR psychiatric OR ADHD OR quality of life)</td>
+<td>95</td>
+</tr>
+<tr>
+<td>7</td>
+<td>AD動物モデル × 行動異常／脳、IL-31 × 脳・ミクログリア、IL31RA × 精神疾患 など</td>
+<td>補助的に実施</td>
+</tr>
+</tbody>
+</table></div>
+<p>ヒットした論文のタイトルを見て、テーマに直接関わる約60本を選び、抄録を読みました。</p>
+<hr />
+<h2>3. 根拠の整理</h2>
+<h3>3-A. AD と ADHD／神経発達症の疫学的関連</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文献</th>
+<th>デザイン・対象</th>
+<th>主な結果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Schmitt 2009 JAMA<sup id="fnref-schmitt2009"><a class="footnote-ref" href="#fn-schmitt2009">1</a></sup></td>
+<td>独・人口ベース（Research Letter）</td>
+<td>AD と ADHD の関連を初期に報告（抄録なし、書誌情報のみ）</td>
+</tr>
+<tr>
+<td>Schmitt 2010 Allergy<sup id="fnref-schmitt2010"><a class="footnote-ref" href="#fn-schmitt2010">2</a></sup></td>
+<td>系統的レビュー（20研究、170,175人）</td>
+<td>湿疹だけがADHDと独立して関連した。喘息とADHDの関連は、湿疹による交絡で一部説明される。研究の多くは横断研究で、症例定義も不十分</td>
+</tr>
+<tr>
+<td>Romanos 2010 JECH<sup id="fnref3-romanos2010"><a class="footnote-ref" href="#fn-romanos2010">3</a></sup></td>
+<td>独 KiGGS、3–17歳 13,318人</td>
+<td>全体の OR 1.54（1.24–1.93）。<strong>3–11歳のサブグループ（6,484人）</strong>で、睡眠障害との交互作用が見られた（OR 2.02、95%CI 1.03–3.97、p=0.04）。睡眠障害あり群 OR 2.67、なし群 OR 1.24（有意差なし）</td>
+</tr>
+<tr>
+<td>Schmitt 2010 JACI（GINIplus）<sup id="fnref-schmitt2010jaci"><a class="footnote-ref" href="#fn-schmitt2010jaci">4</a></sup></td>
+<td>出生コホート 2,916人</td>
+<td>乳児期発症の湿疹 → 10歳時の精神的問題（SDQ総得点）OR 1.49</td>
+</tr>
+<tr>
+<td>Schmitt 2011 Allergy（LISAplus）<sup id="fnref-schmitt2011"><a class="footnote-ref" href="#fn-schmitt2011">5</a></sup></td>
+<td>出生コホート 1,578人</td>
+<td>乳児期の湿疹 → 10歳時の多動・不注意 OR 1.78（1.02–3.09）。湿疹に睡眠障害が重なると、情緒・行為の問題が増えた</td>
+</tr>
+<tr>
+<td>Schmitt 2013（ドイツ語のメタ解析）<sup id="fnref2-schmitt2013"><a class="footnote-ref" href="#fn-schmitt2013">6</a></sup></td>
+<td>4研究を統合</td>
+<td>統合 OR 1.43（1.25–1.64）</td>
+</tr>
+<tr>
+<td>Strom 2016 BJD<sup id="fnref3-strom2016"><a class="footnote-ref" href="#fn-strom2016">7</a></sup></td>
+<td>米国の全国調査、小児354,416人・成人34,613人</td>
+<td>小児 aOR 1.14、成人 aOR 1.61。<strong>重症AD かつ 十分に眠れた夜が週0–3日</strong>の小児では OR 16.83（7.02–40.33）。ただし、軽症〜中等症ADだけでも OR 1.56 だった（横断調査のサブグループ解析で、CIが広い）</td>
+</tr>
+<tr>
+<td>Schans 2017 Neurosci Biobehav Rev<sup id="fnref2-schans2017"><a class="footnote-ref" href="#fn-schans2017">8</a></sup></td>
+<td>縦断研究のメタ解析</td>
+<td>湿疹 OR 1.32（1.20–1.45）、異質性は低い</td>
+</tr>
+<tr>
+<td>Miyazaki 2017 BMC Psychiatry<sup id="fnref2-miyazaki2017"><a class="footnote-ref" href="#fn-miyazaki2017">9</a></sup></td>
+<td><strong>ADHD児</strong>のアレルギー疾患のメタ解析（5研究）</td>
+<td>喘息 OR 1.80。ADもADHD群でやや多かったが、異質性が大きい</td>
+</tr>
+<tr>
+<td>Xie 2019 Front Psychol<sup id="fnref2-xie2019"><a class="footnote-ref" href="#fn-xie2019">10</a></sup></td>
+<td>メタ解析（37研究、206万人）</td>
+<td>AD児のADHD OR 1.56（1.38–1.77）、睡眠障害 OR 2.10、ASD OR 2.57。※抄録には "no significant difference in risks for ADHD…" とあるが、これは疾患間の異質性検定（Qb, p=0.138）の結果。ADHDとの関連がなかったという意味ではない</td>
+</tr>
+<tr>
+<td>Cheng 2024 Dermatology<sup id="fnref2-cheng2024"><a class="footnote-ref" href="#fn-cheng2024">11</a></sup></td>
+<td>メタ解析（24研究、7,137万人）</td>
+<td>ADHD OR 1.28（1.18–1.40）、ASD OR 1.87。重症ADと学童・思春期で関連が強い</td>
+</tr>
+<tr>
+<td>Wang 2025 Ann Med<sup id="fnref4-wang2025"><a class="footnote-ref" href="#fn-wang2025">12</a></sup></td>
+<td>双方向メタ解析（49研究）</td>
+<td>AD → ADHD OR 1.34、ADHD → AD OR 1.45。重症AD（OR 2.62）・睡眠障害合併（OR 2.43）で関連が強い</td>
+</tr>
+<tr>
+<td>Wang 2026 Front Med<sup id="fnref2-wang2026"><a class="footnote-ref" href="#fn-wang2026">13</a></sup></td>
+<td>小児の神経発達症のメタ解析（39研究）</td>
+<td>ADHD OR 1.34、ASD OR 2.11、学習障害 OR 1.71。著者自身が、異質性・検出バイアス・観察研究であることによる限界を明記</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>反対の結果・慎重な結果</strong></p>
+<ul>
+<li><strong>Paller 2024</strong><sup id="fnref-paller2024"><a class="footnote-ref" href="#fn-paller2024">15</a></sup></li>
+<li>対象: ADHDと診断されていない中等症〜重症ADの思春期患者 44人</li>
+<li>結果: 睡眠・QOLへの影響は大きかったものの、客観的な注意検査（CPT-3）の成績は一般集団の基準値と同等でした。</li>
+<li>限界: 同時に比較する対照群はありません。ADHD診断者は除外されています。研究資金は Regeneron／Sanofi です。</li>
+<li><strong>Schmitt 2018</strong><sup id="fnref-schmitt2018"><a class="footnote-ref" href="#fn-schmitt2018">14</a></sup></li>
+<li>対象: ADのみ 42人、ADHDのみ 34人、両方 31人、健常児 47人</li>
+<li>結果: AD児のADHD症状は、<strong>現在の皮疹の重症度とも、かゆみ・睡眠障害のVASとも関連しませんでした</strong>。関連したのは、過去の抗ヒスタミン薬の使用です（OR 1.88、1.04–3.39）。</li>
+<li>解釈: 著者は、抗ヒスタミン薬の使用が「過去の重症度や睡眠障害の代わりの指標」になっている可能性を挙げています。</li>
+<li><strong>Zhu 2026（系統的レビュー）</strong><sup id="fnref-zhu2026"><a class="footnote-ref" href="#fn-zhu2026">16</a></sup></li>
+<li>思春期のADHDについては結果が不均一で、関連を確認できなかった研究もあります。</li>
+<li><strong>Chang 2022</strong><sup id="fnref-chang2022"><a class="footnote-ref" href="#fn-chang2022">47</a></sup></li>
+<li>ADHD・アトピー性疾患の有無で4群に分けた187人の研究です。</li>
+<li>アトピー性疾患の有病率は、ADHDの有無で差がありませんでした。</li>
+</ul>
+<h3>3-B. 媒介因子としての睡眠</h3>
+<ul>
+<li><strong>Camfferman 2010</strong><sup id="fnref-camfferman2010"><a class="footnote-ref" href="#fn-camfferman2010">17</a></sup>（湿疹 77人、対照 30人の横断研究）</li>
+<li>構造方程式モデリングでは、湿疹が多動・ADHD指標・反抗的行動に与える影響は睡眠を介しており、直接の効果はありませんでした。</li>
+<li>ただし横断研究なので、媒介を「証明した」とは言えません。媒介と「矛盾しない」結果です。</li>
+<li><strong>Romanos 2010</strong><sup id="fnref-romanos2010"><a class="footnote-ref" href="#fn-romanos2010">3</a></sup>、<strong>Strom 2016</strong><sup id="fnref-strom2016"><a class="footnote-ref" href="#fn-strom2016">7</a></sup>、<strong>Wang 2025</strong><sup id="fnref-wang2025"><a class="footnote-ref" href="#fn-wang2025">12</a></sup></li>
+<li>いずれも、睡眠障害がある群で関連が強くなりました。</li>
+<li><strong>Radtke 2023（総説）</strong><sup id="fnref-radtke2023"><a class="footnote-ref" href="#fn-radtke2023">18</a></sup></li>
+<li>提案されている機序のうち、比較的詳しく調べられているのは睡眠だけだと述べています。</li>
+<li><strong>反証</strong></li>
+<li>Paller 2024<sup id="fnref2-paller2024"><a class="footnote-ref" href="#fn-paller2024">15</a></sup>: 睡眠障害があっても、注意検査は正常でした。</li>
+<li>Schmitt 2018<sup id="fnref2-schmitt2018"><a class="footnote-ref" href="#fn-schmitt2018">14</a></sup>: 睡眠障害のVASとADHD症状は関連しませんでした。</li>
+</ul>
+<h3>3-C. IL-31 の生物学（かゆみ・神経・睡眠）</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文献</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dillon 2004 Nat Immunol<sup id="fnref2-dillon2004"><a class="footnote-ref" href="#fn-dillon2004">20</a></sup></td>
+<td>IL-31を同定した論文。Th2細胞が作り、受容体はIL-31RAとOSMRの複合体。過剰発現マウスでは強いかゆみ・脱毛・皮膚炎が起きた</td>
+</tr>
+<tr>
+<td>Raap 2008 JACI<sup id="fnref-raap2008"><a class="footnote-ref" href="#fn-raap2008">21</a></sup></td>
+<td>成人ADで血清IL-31が重症度と相関（レターのため抄録なし、書誌情報のみ）</td>
+</tr>
+<tr>
+<td>Raap 2012 PAI<sup id="fnref2-raap2012"><a class="footnote-ref" href="#fn-raap2012">22</a></sup></td>
+<td>外因性AD 60人・内因性AD 5人・健常児 20人。IL-31はどちらのAD型でも上昇していた。<strong>外因性ADでは、SCORAD・不眠（p&lt;0.05）・IL-4・IL-13と相関したが、かゆみの強さ・IgE・ECPとは相関しなかった</strong>。抄録には、重症度で調整したかどうかの記載はない</td>
+</tr>
+<tr>
+<td>Cevikbas 2014 JACI<sup id="fnref2-cevikbas2014"><a class="footnote-ref" href="#fn-cevikbas2014">23</a></sup></td>
+<td>ヒトとマウスの後根神経節（DRG）神経がIL-31RAを発現していた。IL-31によるかゆみはTRPV1/TRPA1に依存し、脊髄腔内に投与してもかゆみが起きた</td>
+</tr>
+<tr>
+<td>Feld 2016 JACI<sup id="fnref-feld2016"><a class="footnote-ref" href="#fn-feld2016">24</a></sup></td>
+<td>IL-31が知覚神経線維を伸ばし、枝分かれを増やした（STAT3依存）。皮膚の神経線維密度も増えた</td>
+</tr>
+<tr>
+<td>Kunimura 2021 総説<sup id="fnref-kunimura2021"><a class="footnote-ref" href="#fn-kunimura2021">25</a></sup></td>
+<td>IL-31の産生にはEPAS1が、IL-31によるかゆみの伝達にはニューロキニンB（NKB）が関わる</td>
+</tr>
+<tr>
+<td>Matsuo 2021 Allergy<sup id="fnref-matsuo2021"><a class="footnote-ref" href="#fn-matsuo2021">26</a></sup></td>
+<td>中枢神経系でERK2を欠くマウスでは、IL-31による機械的かゆみが軽くなった</td>
+</tr>
+<tr>
+<td>Kabashima 2021 総説<sup id="fnref-kabashima2021"><a class="footnote-ref" href="#fn-kabashima2021">27</a></sup></td>
+<td>IL-31は治療標的として重要。かゆみが睡眠や精神的健康にも負担をかけることに触れている</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>中枢神経系での IL-31 に関する断片的なデータ</strong>（AD・神経発達症とは別の文脈です）</p>
+<ul>
+<li><strong>Che 2020</strong><sup id="fnref-che2020"><a class="footnote-ref" href="#fn-che2020">28</a></sup>: マウスのミクログリア細胞株が、LPSで刺激するとIL-31を作りました（in vitro）。</li>
+<li><strong>Jiang 2024</strong><sup id="fnref-jiang2024"><a class="footnote-ref" href="#fn-jiang2024">29</a></sup>: 高齢者の脳出血後、アストロサイト由来のIL-31がミクログリアのIL-31Rを介して神経炎症を悪化させました。</li>
+<li><strong>Ban 2008</strong><sup id="fnref-ban2008"><a class="footnote-ref" href="#fn-ban2008">53</a></sup>: 韓国人の統合失調症218人と対照379人で、IL31RA遺伝子の多型と統合失調症が関連しました。単一研究で、再現されていません。</li>
+<li>限界: これらはどれも、末梢（皮膚）のIL-31や、発達中の脳への影響を示すものではありません。また、抗体医薬であるネモリズマブが脳に移行するかどうかを扱った文献は見つかりませんでした。</li>
+</ul>
+<h3>3-D. 抗IL-31RA抗体（ネモリズマブ）と睡眠・中枢関連の所見</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文献</th>
+<th>対象</th>
+<th>かゆみ</th>
+<th>睡眠・その他</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ruzicka 2017 NEJM<sup id="fnref-ruzicka2017"><a class="footnote-ref" href="#fn-ruzicka2017">30</a></sup></td>
+<td>成人AD、第2相（264人）</td>
+<td>VAS −43.7〜−63.1%（プラセボ −20.9%）</td>
+<td>抄録に睡眠データなし</td>
+</tr>
+<tr>
+<td>Kabashima 2018 JACI<sup id="fnref2-kabashima2018"><a class="footnote-ref" href="#fn-kabashima2018">48</a></sup></td>
+<td>上記試験の52週延長（191人）</td>
+<td>64週まで効果が維持された</td>
+<td>背景の記述で、第2相の part A は「かゆみ・皮膚炎・睡眠を改善した」と要約されている</td>
+</tr>
+<tr>
+<td>Kabashima 2020 NEJM<sup id="fnref2-kabashima2020"><a class="footnote-ref" href="#fn-kabashima2020">31</a></sup></td>
+<td>日本人AD（13歳以上）、第3相（215人）</td>
+<td>VAS −42.8%（プラセボ −21.4%）</td>
+<td>ISI ≤7 の割合: 55% vs 21%（副次評価項目。抄録にp値・CIの記載なし）</td>
+</tr>
+<tr>
+<td>Silverberg 2024 Lancet（ARCADIA 1/2）<sup id="fnref2-silverberg2024"><a class="footnote-ref" href="#fn-silverberg2024">32</a></sup></td>
+<td>12歳以上 1,728人</td>
+<td>第1週から改善</td>
+<td>睡眠障害NRSの4点以上改善が第16週で有意（主要な副次評価項目）</td>
+</tr>
+<tr>
+<td>Sidbury 2022<sup id="fnref-sidbury2022"><a class="footnote-ref" href="#fn-sidbury2022">33</a></sup></td>
+<td>12–17歳、非盲検・対照なし（20人）</td>
+<td>PP-NRS −43.2%</td>
+<td>睡眠障害NRS −53.5% ± 47.8%（ばらつきが大きい）</td>
+</tr>
+<tr>
+<td>Igarashi 2023 BJD<sup id="fnref-igarashi2023"><a class="footnote-ref" href="#fn-igarashi2023">34</a></sup></td>
+<td><strong>日本人小児 6–12歳</strong>、第3相（89人）</td>
+<td>5段階かゆみスコアで有意に改善</td>
+<td>抄録に睡眠の数値なし</td>
+</tr>
+<tr>
+<td>Igarashi 2025 BJD<sup id="fnref-igarashi2025"><a class="footnote-ref" href="#fn-igarashi2025">49</a></sup></td>
+<td>上記試験の68週延長</td>
+<td>改善が維持された</td>
+<td>家族のQOL評価（DFI）で<strong>家族の睡眠の質</strong>が改善した。本人の睡眠の数値は抄録になし</td>
+</tr>
+<tr>
+<td>Horimukai 2025 症例報告<sup id="fnref-horimukai2025"><a class="footnote-ref" href="#fn-horimukai2025">35</a></sup></td>
+<td>16歳男性</td>
+<td>皮疹は改善した</td>
+<td>投与の翌日から日中の眠気が増し（ESS上昇）、中止で消えた。著者は、概日リズムの変化とIL-31阻害の中枢作用の両方を可能性として挙げている</td>
+</tr>
+<tr>
+<td>Chen 2025 FAERS<sup id="fnref-chen2025"><a class="footnote-ref" href="#fn-chen2025">50</a></sup></td>
+<td>市販後の有害事象報告（不均衡分析）</td>
+<td>―</td>
+<td>「睡眠障害」が新しいシグナルとして検出された（自発報告なので因果は不明）</td>
+</tr>
+<tr>
+<td>Katagiri 2025<sup id="fnref-katagiri2025"><a class="footnote-ref" href="#fn-katagiri2025">51</a></sup></td>
+<td>カニクイザルの出生前後・幼若期の試験</td>
+<td>―</td>
+<td>神経系の評価を含め、出生後の身体・機能の発達に影響はなかった</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>重要な限界:</strong> ネモリズマブの試験で、<strong>注意・多動・神経発達を評価項目にしたものは見つかりませんでした</strong>。「睡眠が良くなればADHD症状も減る」は、まだ検証されていない仮説です。</li>
+<li>睡眠への影響は、改善（試験全体）と眠気（症例報告・FAERS）の両方向で報告されています。</li>
+</ul>
+<h3>3-E. ASD と IL-31</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文献</th>
+<th>内容</th>
+<th>注意点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ahmad 2020 J Neuroimmunol<sup id="fnref3-ahmad2020"><a class="footnote-ref" href="#fn-ahmad2020">36</a></sup></td>
+<td>ASD児の末梢血単核球で、CXCR1+IL-31+ 細胞と IL-31 の mRNA・タンパクが増えていた</td>
+<td>横断研究で、表現量の比較のみ。抄録に症例数やAD合併の記載はない。タイトルの「contributes to」は因果を示唆するが、データは因果を示していない</td>
+</tr>
+<tr>
+<td>Tsilioni 2015 Transl Psychiatry<sup id="fnref3-tsilioni2015"><a class="footnote-ref" href="#fn-tsilioni2015">52</a></sup></td>
+<td>ASD児の<strong>血清IL-31は対照と差がなかった</strong>（IL-6・TNFは上昇）</td>
+<td>測ったのは血清で、Ahmad 2020（細胞内の発現）とは測定対象が違う</td>
+</tr>
+<tr>
+<td>Shin 2021 BMC Neurosci<sup id="fnref-shin2021"><a class="footnote-ref" href="#fn-shin2021">37</a></sup></td>
+<td>ASDモデル（胎仔期バルプロ酸曝露）のマウスで、皮膚と脳の両方にAD様のセラミド変化とIL-4/5/13・IFNγ・マスト細胞の増加が見られた</td>
+<td>IL-31は測っていない。著者の一人に関連特許の利益相反がある</td>
+</tr>
+<tr>
+<td>Cao 2024 MR<sup id="fnref3-cao2024"><a class="footnote-ref" href="#fn-cao2024">42</a></sup></td>
+<td>AD → ASD（OR 1.131）は、逆因果に左右されないと判断された</td>
+<td>遺伝的な傾向のレベルでの結果。IL-31は扱っていない</td>
+</tr>
+</tbody>
+</table></div>
+<h3>3-F. 動物モデル：AD様皮膚炎と脳・行動（IL-31以外の経路）</h3>
+<ul>
+<li><strong>Park 2018 Sci Rep</strong><sup id="fnref-park2018"><a class="footnote-ref" href="#fn-park2018">38</a></sup></li>
+<li>NC/NgaマウスのAD様皮膚炎で、HPA軸が過剰に活性化しました。前頭前皮質・線条体・青斑核では、ドパミンとノルアドレナリンの調節が乱れました。メラトニンで抑えられました。</li>
+<li>著者は「ADHD様現象」と呼んでいますが、抄録の範囲では神経化学的な所見だけで、行動試験の記載はありません。</li>
+<li><strong>Zhang 2026 BBI</strong><sup id="fnref-zhang2026"><a class="footnote-ref" href="#fn-zhang2026">39</a></sup></li>
+<li>MC903で起こしたAD様皮膚炎で、血液脳関門が壊れ、不安・抑うつ・認知障害が出ました。抗IL-17A抗体で改善しました。</li>
+<li><strong>Matsuda 2026 Transl Psychiatry</strong><sup id="fnref-matsuda2026"><a class="footnote-ref" href="#fn-matsuda2026">40</a></sup></li>
+<li>NC/Tndマウスで、血中のIL-6とsIL-6Rαが海馬の神経新生を抑え、抑うつ様行動を起こしました。</li>
+<li>まとめ: 皮膚の炎症が中枢に影響する経路については、<strong>IL-31よりもIL-6・IL-17の根拠が先行しています</strong>。</li>
+</ul>
+<h3>3-G. 遺伝学・因果推論</h3>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>文献</th>
+<th>方法</th>
+<th>AD ↔ ADHD に関する結論</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ng 2023 Exp Dermatol<sup id="fnref3-ng2023"><a class="footnote-ref" href="#fn-ng2023">41</a></sup></td>
+<td>双方向2標本MR（欧州系）</td>
+<td><strong>どちらの方向にも因果は見られなかった</strong>（AD → ADHD OR 1.02）</td>
+</tr>
+<tr>
+<td>Cao 2024 BMC Psychiatry<sup id="fnref4-cao2024"><a class="footnote-ref" href="#fn-cao2024">42</a></sup></td>
+<td>双方向MR</td>
+<td>ADHD → AD が強い（OR 1.112、P=9.2×10⁻⁴⁰）。AD → ADHD（OR 1.116、P=0.033）は逆因果の影響を除けない。逆因果に左右されないのは AD → ASD のみ</td>
+</tr>
+<tr>
+<td>Wu 2025 Acta Derm Venereol<sup id="fnref3-wu2025"><a class="footnote-ref" href="#fn-wu2025">43</a></sup></td>
+<td>双方向MR（8疾患）</td>
+<td>ADHD・ASD との因果はなし（AD → 不安のみ有意）</td>
+</tr>
+<tr>
+<td>Antonatos 2025 Hum Genomics<sup id="fnref3-antonatos2025"><a class="footnote-ref" href="#fn-antonatos2025">44</a></sup></td>
+<td>ゲノム全体の多面発現解析とMR</td>
+<td>AD と ADHD の間に<strong>正の遺伝相関</strong>がある。一方、MRで有意だったのは、うつ病・双極性障害の遺伝的傾向が AD を増やす方向だけで、ADHDとの因果は示されていない</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li>Antonatos 2025 は、AD と5つの精神神経疾患にまたがって37の多面発現遺伝子座を見つけ、TNF や JAK-STAT3 経路を AD の創薬標的候補として挙げています。ただし、<strong>ADHD と共有する遺伝子座に限った話ではありません</strong>。</li>
+<li>STAT3 は IL-31 だけでなく、IL-6・OSM・IL-22 など多くのサイトカインのシグナルの下流にあります。したがって、この結果から IL-31 の関与を推測することはできません。</li>
+</ul>
+<h3>3-H. 治療介入と精神・神経発達のアウトカム（参考：IL-4/13経路）</h3>
+<ul>
+<li><strong>Tsai 2024 Allergy</strong><sup id="fnref-tsai2024"><a class="footnote-ref" href="#fn-tsai2024">45</a></sup>（小児AD）</li>
+<li>デュピルマブを使った群は、他の全身療法（全身ステロイドを含む）の群に比べ、ADHDの新規診断が少なくなっていました（RR 0.54、0.38–0.75）。</li>
+<li><strong>Lin 2025 AAAI</strong><sup id="fnref-lin2025"><a class="footnote-ref" href="#fn-lin2025">46</a></sup>（成人AD）</li>
+<li>不安・抑うつ・睡眠障害は減りましたが、ADHDは有意差なし（HR 0.92）でした。</li>
+<li>注意点</li>
+<li>どちらも電子カルテを使った後ろ向き研究です。どの薬を選ぶかが患者の状態で決まるため、その偏り（チャネリングバイアス）や適応による交絡が残ります。</li>
+<li>Tsai 2024 の抄録には因果を示す言い回しがありますが、研究デザインからは因果は言えません。</li>
+<li>IL-31を直接阻害するネモリズマブで同じ解析をした研究は見つかりませんでした。</li>
+</ul>
+<hr />
+<h2>4. 仮説の整理（文献から組み立てた経路と、その弱点）</h2>
+<pre><code> Th2炎症 ──► IL-31 ──► DRG神経 IL-31RA ──► かゆみ・掻破 ──► 睡眠障害 ──► 注意・多動症状
+  (AD)    (Dillon 2004)  (Cevikbas 2014)                              (Romanos 2010, Strom 2016,
+            │                                                          Camfferman 2010)
+            └── 血清IL-31は「不眠」と相関するが、                         ✕ 反証: Paller 2024
+                「かゆみ」とは相関しない (Raap 2012)                        ✕ 反証: Schmitt 2018
+                → かゆみを経由しない経路、または交絡の可能性
+
+ IL-31の中枢作用: 方向も含めて不明
+   ・IL-31RAを阻害すると日中の眠気が出た例 (Horimukai 2025, FAERS: Chen 2025)
+   ・脳出血でのアストロサイト由来IL-31 (Jiang 2024)。ADや発達中の脳とは別の文脈
+   ・サルの発達毒性試験では神経系への影響なし (Katagiri 2025)
+
+ IL-31以外の経路（根拠はこちらが先行）:
+   ・IL-6／IL-17 による血液脳関門の破綻・神経炎症 (Matsuda 2026, Zhang 2026)
+   ・心理的ストレス → HPA軸・カテコールアミン (Park 2018, Buske-Kirschbaum 2013)
+   ・抗ヒスタミン薬（過去の重症度の代わりの指標の可能性） (Schmitt 2018)
+   ・遺伝的な共通素因（非特異的。IL-31とは結びつかない） (Antonatos 2025)
+</code></pre>
+<p>Buske-Kirschbaum 2013<sup id="fnref-buske2013"><a class="footnote-ref" href="#fn-buske2013">19</a></sup>は、ADとADHDの関係について3つのモデルを示しています。</p>
+<ol>
+<li>ADの炎症やストレスが、前頭前野の成熟を妨げる</li>
+<li>ADHDによるストレスが、ADを悪化させる</li>
+<li>両者に共通の素因がある</li>
+</ol>
+<p>IL-31は、1のうち「かゆみ・皮膚炎 → 睡眠」の部分に入る候補の一つです。ただし、この部分にも反証があり、まだ検証されていません。</p>
+<hr />
+<h2>5. 根拠の限界と研究ギャップ</h2>
+<ol>
+<li><strong>IL-31 × ADHD を直接調べた研究がありません。</strong><ul>
+<li>ADHD児の血清IL-31を測った研究や、IL-31と注意・行動の指標の相関を見た研究は見つかりませんでした。</li>
+<li>ADHDとアトピーのサイトカインを調べた研究<sup id="fnref3-chang2022"><a class="footnote-ref" href="#fn-chang2022">47</a></sup>でも、IL-31は測定項目に入っていません。</li>
+</ul>
+</li>
+<li><strong>疫学研究の多くは横断研究です。</strong><ul>
+<li>ADHDの判定には、保護者の報告とカルテの診断が混在しています。</li>
+<li>受診の多い子どもほど診断されやすいという検出バイアスがあります。Wang 2026 の著者もこの点を明記しています。</li>
+</ul>
+</li>
+<li><strong>交絡因子があります。</strong><ul>
+<li>抗ヒスタミン薬<sup id="fnref4-schmitt2018"><a class="footnote-ref" href="#fn-schmitt2018">14</a></sup>、睡眠、心理社会的ストレス、他のアレルギー疾患です。</li>
+</ul>
+</li>
+<li><strong>MR研究の結論は一致しておらず、多くは AD → ADHD の因果を支持していません</strong><sup id="fnref-ng2023"><a class="footnote-ref" href="#fn-ng2023">41</a></sup><sup id="fnref-cao2024"><a class="footnote-ref" href="#fn-cao2024">42</a></sup><sup id="fnref-wu2025"><a class="footnote-ref" href="#fn-wu2025">43</a></sup><sup id="fnref-antonatos2025"><a class="footnote-ref" href="#fn-antonatos2025">44</a></sup>。<ul>
+<li>使われたデータは主に欧州系の集団です。</li>
+</ul>
+</li>
+<li><strong>「IL-31 → かゆみ → 睡眠」の経路は、ヒトのデータと完全には合っていません。</strong><ul>
+<li>Raap 2012 では、IL-31は「不眠」と相関しましたが、「かゆみ」とは相関しませんでした。</li>
+<li>Schmitt 2018 では、かゆみと睡眠障害のVASがADHD症状と関連しませんでした。</li>
+</ul>
+</li>
+<li><strong>ネモリズマブの臨床試験には、神経発達・注意の評価項目がありません。</strong><ul>
+<li>小児（6–12歳）の第3相試験と68週延長試験<sup id="fnref2-igarashi2023"><a class="footnote-ref" href="#fn-igarashi2023">34</a></sup><sup id="fnref2-igarashi2025"><a class="footnote-ref" href="#fn-igarashi2025">49</a></sup>があるので、睡眠や行動について追加解析をする余地があります。</li>
+</ul>
+</li>
+<li><strong>中枢作用を示す材料は、方向がばらばらで量も少ないです。</strong><ul>
+<li>症例報告<sup id="fnref2-horimukai2025"><a class="footnote-ref" href="#fn-horimukai2025">35</a></sup>、自発報告<sup id="fnref2-chen2025"><a class="footnote-ref" href="#fn-chen2025">50</a></sup>、ADとは別の文脈の研究<sup id="fnref2-jiang2024"><a class="footnote-ref" href="#fn-jiang2024">29</a></sup><sup id="fnref2-che2020"><a class="footnote-ref" href="#fn-che2020">28</a></sup><sup id="fnref2-ban2008"><a class="footnote-ref" href="#fn-ban2008">53</a></sup>、そしてサルの試験での陰性結果<sup id="fnref2-katagiri2025"><a class="footnote-ref" href="#fn-katagiri2025">51</a></sup>だけです。</li>
+</ul>
+</li>
+<li><strong>ASDとIL-31の結果は矛盾しており</strong><sup id="fnref-ahmad2020"><a class="footnote-ref" href="#fn-ahmad2020">36</a></sup><sup id="fnref-tsilioni2015"><a class="footnote-ref" href="#fn-tsilioni2015">52</a></sup>、どちらもAD合併を考慮していません。</li>
+</ol>
+<hr />
+<h2>6. 文献一覧（書誌事項とリンク）</h2>
+<p>表記: 著者. タイトル. 雑誌. 年;巻(号):頁. DOI / PMID。リンクは PubMed と DOI の2種類です。全てのPMIDとDOIの組み合わせを PubMed と Crossref で照合済みです。GitHubでは、脚注は本文中で最初に引用された順に番号が振られ、ページ末尾に並びます。</p><div class="footnote">
+<hr />
+<ol>
+<li id="fn-schmitt2009">
+<p>Schmitt J, Romanos M, Schmitt NM, Meurer M, Kirch W. Atopic eczema and attention-deficit/hyperactivity disorder in a population-based sample of children and adolescents. <em>JAMA</em>. 2009;301(7):724-726. doi:<a href="https://doi.org/10.1001/jama.2009.136" target="_blank" rel="noopener">10.1001/jama.2009.136</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/19224748/" target="_blank" rel="noopener">19224748</a>（抄録なし、書誌情報のみ）&#160;<a class="footnote-backref" href="#fnref-schmitt2009" title="Jump back to footnote 1 in the text">↩</a></p>
+</li>
+<li id="fn-schmitt2010">
+<p>Schmitt J, Buske-Kirschbaum A, Roessner V. Is atopic disease a risk factor for attention-deficit/hyperactivity disorder? A systematic review. <em>Allergy</em>. 2010;65(12):1506-1524. doi:<a href="https://doi.org/10.1111/j.1398-9995.2010.02449.x" target="_blank" rel="noopener">10.1111/j.1398-9995.2010.02449.x</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/20716320/" target="_blank" rel="noopener">20716320</a>&#160;<a class="footnote-backref" href="#fnref-schmitt2010" title="Jump back to footnote 2 in the text">↩</a></p>
+</li>
+<li id="fn-romanos2010">
+<p>Romanos M, Gerlach M, Warnke A, Schmitt J. Association of attention-deficit/hyperactivity disorder and atopic eczema modified by sleep disturbance in a large population-based sample. <em>J Epidemiol Community Health</em>. 2010;64(3):269-273. doi:<a href="https://doi.org/10.1136/jech.2009.093534" target="_blank" rel="noopener">10.1136/jech.2009.093534</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/19692717/" target="_blank" rel="noopener">19692717</a>&#160;<a class="footnote-backref" href="#fnref-romanos2010" title="Jump back to footnote 3 in the text">↩</a><a class="footnote-backref" href="#fnref2-romanos2010" title="Jump back to footnote 3 in the text">↩</a><a class="footnote-backref" href="#fnref3-romanos2010" title="Jump back to footnote 3 in the text">↩</a></p>
+</li>
+<li id="fn-schmitt2010jaci">
+<p>Schmitt J, Apfelbacher C, Chen CM, et al. Infant-onset eczema in relation to mental health problems at age 10 years: results from a prospective birth cohort study (German Infant Nutrition Intervention plus). <em>J Allergy Clin Immunol</em>. 2010;125(2):404-410. doi:<a href="https://doi.org/10.1016/j.jaci.2009.10.055" target="_blank" rel="noopener">10.1016/j.jaci.2009.10.055</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/20159252/" target="_blank" rel="noopener">20159252</a>&#160;<a class="footnote-backref" href="#fnref-schmitt2010jaci" title="Jump back to footnote 4 in the text">↩</a></p>
+</li>
+<li id="fn-schmitt2011">
+<p>Schmitt J, Chen CM, Apfelbacher C, et al. Infant eczema, infant sleeping problems, and mental health at 10 years of age: the prospective birth cohort study LISAplus. <em>Allergy</em>. 2011;66(3):404-411. doi:<a href="https://doi.org/10.1111/j.1398-9995.2010.02487.x" target="_blank" rel="noopener">10.1111/j.1398-9995.2010.02487.x</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/21029113/" target="_blank" rel="noopener">21029113</a>&#160;<a class="footnote-backref" href="#fnref-schmitt2011" title="Jump back to footnote 5 in the text">↩</a></p>
+</li>
+<li id="fn-schmitt2013">
+<p>Schmitt J, Apfelbacher C, Heinrich J, Weidinger S, Romanos M. [Association of atopic eczema and attention-deficit/hyperactivity disorder – meta-analysis of epidemiologic studies]（ドイツ語）. <em>Z Kinder Jugendpsychiatr Psychother</em>. 2013;41(1):35-42. doi:<a href="https://doi.org/10.1024/1422-4917/a000208" target="_blank" rel="noopener">10.1024/1422-4917/a000208</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/23258436/" target="_blank" rel="noopener">23258436</a>&#160;<a class="footnote-backref" href="#fnref-schmitt2013" title="Jump back to footnote 6 in the text">↩</a><a class="footnote-backref" href="#fnref2-schmitt2013" title="Jump back to footnote 6 in the text">↩</a></p>
+</li>
+<li id="fn-strom2016">
+<p>Strom MA, Fishbein AB, Paller AS, Silverberg JI. Association between atopic dermatitis and attention deficit hyperactivity disorder in U.S. children and adults. <em>Br J Dermatol</em>. 2016;175(5):920-929. doi:<a href="https://doi.org/10.1111/bjd.14697" target="_blank" rel="noopener">10.1111/bjd.14697</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/27105659/" target="_blank" rel="noopener">27105659</a>&#160;<a class="footnote-backref" href="#fnref-strom2016" title="Jump back to footnote 7 in the text">↩</a><a class="footnote-backref" href="#fnref2-strom2016" title="Jump back to footnote 7 in the text">↩</a><a class="footnote-backref" href="#fnref3-strom2016" title="Jump back to footnote 7 in the text">↩</a></p>
+</li>
+<li id="fn-schans2017">
+<p>Schans JV, Çiçek R, de Vries TW, Hak E, Hoekstra PJ. Association of atopic diseases and attention-deficit/hyperactivity disorder: A systematic review and meta-analyses. <em>Neurosci Biobehav Rev</em>. 2017;74(Pt A):139-148. doi:<a href="https://doi.org/10.1016/j.neubiorev.2017.01.011" target="_blank" rel="noopener">10.1016/j.neubiorev.2017.01.011</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/28111269/" target="_blank" rel="noopener">28111269</a>&#160;<a class="footnote-backref" href="#fnref-schans2017" title="Jump back to footnote 8 in the text">↩</a><a class="footnote-backref" href="#fnref2-schans2017" title="Jump back to footnote 8 in the text">↩</a></p>
+</li>
+<li id="fn-miyazaki2017">
+<p>Miyazaki C, Koyama M, Ota E, et al. Allergic diseases in children with attention deficit hyperactivity disorder: a systematic review and meta-analysis. <em>BMC Psychiatry</em>. 2017;17(1):120. doi:<a href="https://doi.org/10.1186/s12888-017-1281-7" target="_blank" rel="noopener">10.1186/s12888-017-1281-7</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/28359274/" target="_blank" rel="noopener">28359274</a>&#160;<a class="footnote-backref" href="#fnref-miyazaki2017" title="Jump back to footnote 9 in the text">↩</a><a class="footnote-backref" href="#fnref2-miyazaki2017" title="Jump back to footnote 9 in the text">↩</a></p>
+</li>
+<li id="fn-xie2019">
+<p>Xie QW, Dai X, Tang X, Chan CHY, Chan CLW. Risk of Mental Disorders in Children and Adolescents With Atopic Dermatitis: A Systematic Review and Meta-Analysis. <em>Front Psychol</em>. 2019;10:1773. doi:<a href="https://doi.org/10.3389/fpsyg.2019.01773" target="_blank" rel="noopener">10.3389/fpsyg.2019.01773</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/31447731/" target="_blank" rel="noopener">31447731</a>&#160;<a class="footnote-backref" href="#fnref-xie2019" title="Jump back to footnote 10 in the text">↩</a><a class="footnote-backref" href="#fnref2-xie2019" title="Jump back to footnote 10 in the text">↩</a></p>
+</li>
+<li id="fn-cheng2024">
+<p>Cheng Y, Lu JW, Wang JH, Loh CH, Chen TL. Associations of Atopic Dermatitis with Attention Deficit/Hyperactivity Disorder and Autism Spectrum Disorder: A Systematic Review and Meta-Analysis. <em>Dermatology</em>. 2024;240(1):13-25. doi:<a href="https://doi.org/10.1159/000533366" target="_blank" rel="noopener">10.1159/000533366</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/37939694/" target="_blank" rel="noopener">37939694</a>&#160;<a class="footnote-backref" href="#fnref-cheng2024" title="Jump back to footnote 11 in the text">↩</a><a class="footnote-backref" href="#fnref2-cheng2024" title="Jump back to footnote 11 in the text">↩</a></p>
+</li>
+<li id="fn-wang2025">
+<p>Wang HF, Liu S, Cao Y, Li QS. Bidirectional association between atopic dermatitis and attention deficit hyperactivity disorder: a systematic review and meta-analysis. <em>Ann Med</em>. 2025;57(1):2483370. doi:<a href="https://doi.org/10.1080/07853890.2025.2483370" target="_blank" rel="noopener">10.1080/07853890.2025.2483370</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/40159827/" target="_blank" rel="noopener">40159827</a>&#160;<a class="footnote-backref" href="#fnref-wang2025" title="Jump back to footnote 12 in the text">↩</a><a class="footnote-backref" href="#fnref2-wang2025" title="Jump back to footnote 12 in the text">↩</a><a class="footnote-backref" href="#fnref3-wang2025" title="Jump back to footnote 12 in the text">↩</a><a class="footnote-backref" href="#fnref4-wang2025" title="Jump back to footnote 12 in the text">↩</a></p>
+</li>
+<li id="fn-wang2026">
+<p>Wang HF, Ma CX, Chen ZJ, et al. Neurodevelopmental disorders in pediatric patients with atopic dermatitis: a systematic review and meta-analysis. <em>Front Med (Lausanne)</em>. 2026;13:1975921. doi:<a href="https://doi.org/10.3389/fmed.2026.1975921" target="_blank" rel="noopener">10.3389/fmed.2026.1975921</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/43021869/" target="_blank" rel="noopener">43021869</a>&#160;<a class="footnote-backref" href="#fnref-wang2026" title="Jump back to footnote 13 in the text">↩</a><a class="footnote-backref" href="#fnref2-wang2026" title="Jump back to footnote 13 in the text">↩</a></p>
+</li>
+<li id="fn-schmitt2018">
+<p>Schmitt J, Buske-Kirschbaum A, Tesch F, et al. Increased attention-deficit/hyperactivity symptoms in atopic dermatitis are associated with history of antihistamine use. <em>Allergy</em>. 2018;73(3):615-626. doi:<a href="https://doi.org/10.1111/all.13326" target="_blank" rel="noopener">10.1111/all.13326</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/28975640/" target="_blank" rel="noopener">28975640</a>&#160;<a class="footnote-backref" href="#fnref-schmitt2018" title="Jump back to footnote 14 in the text">↩</a><a class="footnote-backref" href="#fnref2-schmitt2018" title="Jump back to footnote 14 in the text">↩</a><a class="footnote-backref" href="#fnref3-schmitt2018" title="Jump back to footnote 14 in the text">↩</a><a class="footnote-backref" href="#fnref4-schmitt2018" title="Jump back to footnote 14 in the text">↩</a></p>
+</li>
+<li id="fn-paller2024">
+<p>Paller AS, Gonzalez ME, Barnum S, et al. Attentiveness and mental health in adolescents with moderate-to-severe atopic dermatitis without ADHD. <em>Arch Dermatol Res</em>. 2024;316(8):497. doi:<a href="https://doi.org/10.1007/s00403-024-03210-x" target="_blank" rel="noopener">10.1007/s00403-024-03210-x</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39080094/" target="_blank" rel="noopener">39080094</a>&#160;<a class="footnote-backref" href="#fnref-paller2024" title="Jump back to footnote 15 in the text">↩</a><a class="footnote-backref" href="#fnref2-paller2024" title="Jump back to footnote 15 in the text">↩</a><a class="footnote-backref" href="#fnref3-paller2024" title="Jump back to footnote 15 in the text">↩</a></p>
+</li>
+<li id="fn-zhu2026">
+<p>Zhu Z, He J, Lin Z, et al. Atopic dermatitis and psychological disorders in children and adolescents: a systematic review on comorbidities and mechanism. <em>BMC Psychiatry</em>. 2026;26(1):154. doi:<a href="https://doi.org/10.1186/s12888-026-07785-9" target="_blank" rel="noopener">10.1186/s12888-026-07785-9</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41555295/" target="_blank" rel="noopener">41555295</a>&#160;<a class="footnote-backref" href="#fnref-zhu2026" title="Jump back to footnote 16 in the text">↩</a></p>
+</li>
+<li id="fn-camfferman2010">
+<p>Camfferman D, Kennedy JD, Gold M, Martin AJ, Winwood P, Lushington K. Eczema, sleep, and behavior in children. <em>J Clin Sleep Med</em>. 2010;6(6):581-588. PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/21206547/" target="_blank" rel="noopener">21206547</a>（DOIは未登録。PMCID: PMC3014245）&#160;<a class="footnote-backref" href="#fnref-camfferman2010" title="Jump back to footnote 17 in the text">↩</a><a class="footnote-backref" href="#fnref2-camfferman2010" title="Jump back to footnote 17 in the text">↩</a></p>
+</li>
+<li id="fn-radtke2023">
+<p>Radtke S, Grossberg AL, Wan J. Mental health comorbidity in youth with atopic dermatitis: A narrative review of possible mechanisms. <em>Pediatr Dermatol</em>. 2023;40(6):977-982. doi:<a href="https://doi.org/10.1111/pde.15410" target="_blank" rel="noopener">10.1111/pde.15410</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/37665064/" target="_blank" rel="noopener">37665064</a>&#160;<a class="footnote-backref" href="#fnref-radtke2023" title="Jump back to footnote 18 in the text">↩</a></p>
+</li>
+<li id="fn-buske2013">
+<p>Buske-Kirschbaum A, Schmitt J, Plessow F, Romanos M, Weidinger S, Roessner V. Psychoendocrine and psychoneuroimmunological mechanisms in the comorbidity of atopic eczema and attention deficit/hyperactivity disorder. <em>Psychoneuroendocrinology</em>. 2013;38(1):12-23. doi:<a href="https://doi.org/10.1016/j.psyneuen.2012.09.017" target="_blank" rel="noopener">10.1016/j.psyneuen.2012.09.017</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/23141851/" target="_blank" rel="noopener">23141851</a>&#160;<a class="footnote-backref" href="#fnref-buske2013" title="Jump back to footnote 19 in the text">↩</a></p>
+</li>
+<li id="fn-dillon2004">
+<p>Dillon SR, Sprecher C, Hammond A, et al. Interleukin 31, a cytokine produced by activated T cells, induces dermatitis in mice. <em>Nat Immunol</em>. 2004;5(7):752-760. doi:<a href="https://doi.org/10.1038/ni1084" target="_blank" rel="noopener">10.1038/ni1084</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/15184896/" target="_blank" rel="noopener">15184896</a>&#160;<a class="footnote-backref" href="#fnref-dillon2004" title="Jump back to footnote 20 in the text">↩</a><a class="footnote-backref" href="#fnref2-dillon2004" title="Jump back to footnote 20 in the text">↩</a></p>
+</li>
+<li id="fn-raap2008">
+<p>Raap U, Wichmann K, Bruder M, et al. Correlation of IL-31 serum levels with severity of atopic dermatitis. <em>J Allergy Clin Immunol</em>. 2008;122(2):421-423. doi:<a href="https://doi.org/10.1016/j.jaci.2008.05.047" target="_blank" rel="noopener">10.1016/j.jaci.2008.05.047</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/18678344/" target="_blank" rel="noopener">18678344</a>（抄録なし、書誌情報のみ）&#160;<a class="footnote-backref" href="#fnref-raap2008" title="Jump back to footnote 21 in the text">↩</a></p>
+</li>
+<li id="fn-raap2012">
+<p>Raap U, Weißmantel S, Gehring M, Eisenberg AM, Kapp A, Fölster-Holst R. IL-31 significantly correlates with disease activity and Th2 cytokine levels in children with atopic dermatitis. <em>Pediatr Allergy Immunol</em>. 2012;23(3):285-288. doi:<a href="https://doi.org/10.1111/j.1399-3038.2011.01241.x" target="_blank" rel="noopener">10.1111/j.1399-3038.2011.01241.x</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/22509760/" target="_blank" rel="noopener">22509760</a>&#160;<a class="footnote-backref" href="#fnref-raap2012" title="Jump back to footnote 22 in the text">↩</a><a class="footnote-backref" href="#fnref2-raap2012" title="Jump back to footnote 22 in the text">↩</a></p>
+</li>
+<li id="fn-cevikbas2014">
+<p>Cevikbas F, Wang X, Akiyama T, et al. A sensory neuron-expressed IL-31 receptor mediates T helper cell-dependent itch: Involvement of TRPV1 and TRPA1. <em>J Allergy Clin Immunol</em>. 2014;133(2):448-460. doi:<a href="https://doi.org/10.1016/j.jaci.2013.10.048" target="_blank" rel="noopener">10.1016/j.jaci.2013.10.048</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/24373353/" target="_blank" rel="noopener">24373353</a>&#160;<a class="footnote-backref" href="#fnref-cevikbas2014" title="Jump back to footnote 23 in the text">↩</a><a class="footnote-backref" href="#fnref2-cevikbas2014" title="Jump back to footnote 23 in the text">↩</a></p>
+</li>
+<li id="fn-feld2016">
+<p>Feld M, Garcia R, Buddenkotte J, et al. The pruritus- and TH2-associated cytokine IL-31 promotes growth of sensory nerves. <em>J Allergy Clin Immunol</em>. 2016;138(2):500-508.e24. doi:<a href="https://doi.org/10.1016/j.jaci.2016.02.020" target="_blank" rel="noopener">10.1016/j.jaci.2016.02.020</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/27212086/" target="_blank" rel="noopener">27212086</a>&#160;<a class="footnote-backref" href="#fnref-feld2016" title="Jump back to footnote 24 in the text">↩</a></p>
+</li>
+<li id="fn-kunimura2021">
+<p>Kunimura K, Fukui Y. The molecular basis for IL-31 production and IL-31-mediated itch transmission: from biology to drug development. <em>Int Immunol</em>. 2021;33(12):731-736. doi:<a href="https://doi.org/10.1093/intimm/dxab065" target="_blank" rel="noopener">10.1093/intimm/dxab065</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/34491348/" target="_blank" rel="noopener">34491348</a>&#160;<a class="footnote-backref" href="#fnref-kunimura2021" title="Jump back to footnote 25 in the text">↩</a></p>
+</li>
+<li id="fn-matsuo2021">
+<p>Matsuo S, Hashimoto T, Matsuura F, et al. Central, but not peripheral, nervous system ERK2 is essential for itch signals in murine allergic skin inflammation. <em>Allergy</em>. 2021;76(11):3422-3432. doi:<a href="https://doi.org/10.1111/all.14867" target="_blank" rel="noopener">10.1111/all.14867</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/33884632/" target="_blank" rel="noopener">33884632</a>&#160;<a class="footnote-backref" href="#fnref-matsuo2021" title="Jump back to footnote 26 in the text">↩</a></p>
+</li>
+<li id="fn-kabashima2021">
+<p>Kabashima K, Irie H. Interleukin-31 as a Clinical Target for Pruritus Treatment. <em>Front Med (Lausanne)</em>. 2021;8:638325. doi:<a href="https://doi.org/10.3389/fmed.2021.638325" target="_blank" rel="noopener">10.3389/fmed.2021.638325</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/33644103/" target="_blank" rel="noopener">33644103</a>&#160;<a class="footnote-backref" href="#fnref-kabashima2021" title="Jump back to footnote 27 in the text">↩</a></p>
+</li>
+<li id="fn-che2020">
+<p>Che DN, Cho BO, Kim JS, Shin JY, Kang HJ, Jang SI. Effect of Luteolin and Apigenin on the Production of Il-31 and Il-33 in Lipopolysaccharides-Activated Microglia Cells and Their Mechanism of Action. <em>Nutrients</em>. 2020;12(3):811. doi:<a href="https://doi.org/10.3390/nu12030811" target="_blank" rel="noopener">10.3390/nu12030811</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/32204450/" target="_blank" rel="noopener">32204450</a>&#160;<a class="footnote-backref" href="#fnref-che2020" title="Jump back to footnote 28 in the text">↩</a><a class="footnote-backref" href="#fnref2-che2020" title="Jump back to footnote 28 in the text">↩</a></p>
+</li>
+<li id="fn-jiang2024">
+<p>Jiang R, Lu Z, Wang C, et al. Astrocyte-derived Interleukin-31 causes poor prognosis in elderly patients with intracerebral hemorrhage. <em>Brain Pathol</em>. 2024;34(5):e13245. doi:<a href="https://doi.org/10.1111/bpa.13245" target="_blank" rel="noopener">10.1111/bpa.13245</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38354695/" target="_blank" rel="noopener">38354695</a>&#160;<a class="footnote-backref" href="#fnref-jiang2024" title="Jump back to footnote 29 in the text">↩</a><a class="footnote-backref" href="#fnref2-jiang2024" title="Jump back to footnote 29 in the text">↩</a></p>
+</li>
+<li id="fn-ruzicka2017">
+<p>Ruzicka T, Hanifin JM, Furue M, et al; XCIMA Study Group. Anti-Interleukin-31 Receptor A Antibody for Atopic Dermatitis. <em>N Engl J Med</em>. 2017;376(9):826-835. doi:<a href="https://doi.org/10.1056/NEJMoa1606490" target="_blank" rel="noopener">10.1056/NEJMoa1606490</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/28249150/" target="_blank" rel="noopener">28249150</a>&#160;<a class="footnote-backref" href="#fnref-ruzicka2017" title="Jump back to footnote 30 in the text">↩</a></p>
+</li>
+<li id="fn-kabashima2020">
+<p>Kabashima K, Matsumura T, Komazaki H, Kawashima M; Nemolizumab-JP01 Study Group. Trial of Nemolizumab and Topical Agents for Atopic Dermatitis with Pruritus. <em>N Engl J Med</em>. 2020;383(2):141-150. doi:<a href="https://doi.org/10.1056/NEJMoa1917006" target="_blank" rel="noopener">10.1056/NEJMoa1917006</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/32640132/" target="_blank" rel="noopener">32640132</a>&#160;<a class="footnote-backref" href="#fnref-kabashima2020" title="Jump back to footnote 31 in the text">↩</a><a class="footnote-backref" href="#fnref2-kabashima2020" title="Jump back to footnote 31 in the text">↩</a></p>
+</li>
+<li id="fn-silverberg2024">
+<p>Silverberg JI, Wollenberg A, Reich A, et al; ARCADIA 1 and ARCADIA 2 Study Investigators. Nemolizumab with concomitant topical therapy in adolescents and adults with moderate-to-severe atopic dermatitis (ARCADIA 1 and ARCADIA 2): results from two replicate, double-blind, randomised controlled phase 3 trials. <em>Lancet</em>. 2024;404(10451):445-460. doi:<a href="https://doi.org/10.1016/S0140-6736(24)01203-0" target="_blank" rel="noopener">10.1016/S0140-6736(24)01203-0</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39067461/" target="_blank" rel="noopener">39067461</a>&#160;<a class="footnote-backref" href="#fnref-silverberg2024" title="Jump back to footnote 32 in the text">↩</a><a class="footnote-backref" href="#fnref2-silverberg2024" title="Jump back to footnote 32 in the text">↩</a></p>
+</li>
+<li id="fn-sidbury2022">
+<p>Sidbury R, Alpizar S, Laquer V, et al. Pharmacokinetics, Safety, Efficacy, and Biomarker Profiles During Nemolizumab Treatment of Atopic Dermatitis in Adolescents. <em>Dermatol Ther (Heidelb)</em>. 2022;12(3):631-642. doi:<a href="https://doi.org/10.1007/s13555-021-00678-7" target="_blank" rel="noopener">10.1007/s13555-021-00678-7</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/35088348/" target="_blank" rel="noopener">35088348</a>&#160;<a class="footnote-backref" href="#fnref-sidbury2022" title="Jump back to footnote 33 in the text">↩</a></p>
+</li>
+<li id="fn-igarashi2023">
+<p>Igarashi A, Katsunuma T, Matsumura T, Komazaki H; Nemolizumab-JP04 Study Group. Efficacy and safety of nemolizumab in paediatric patients aged 6-12 years with atopic dermatitis with moderate-to-severe pruritus: results from a phase III, randomized, double-blind, placebo-controlled, multicentre study. <em>Br J Dermatol</em>. 2023;190(1):20-28. doi:<a href="https://doi.org/10.1093/bjd/ljad268" target="_blank" rel="noopener">10.1093/bjd/ljad268</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/37522351/" target="_blank" rel="noopener">37522351</a>&#160;<a class="footnote-backref" href="#fnref-igarashi2023" title="Jump back to footnote 34 in the text">↩</a><a class="footnote-backref" href="#fnref2-igarashi2023" title="Jump back to footnote 34 in the text">↩</a></p>
+</li>
+<li id="fn-horimukai2025">
+<p>Horimukai K, Kinoshita M, Takahata N. Severe Atopic Dermatitis With Increasing Daytime Sleepiness Following Nemolizumab Administration: A Case Report. <em>Cureus</em>. 2025;17(1):e78214. doi:<a href="https://doi.org/10.7759/cureus.78214" target="_blank" rel="noopener">10.7759/cureus.78214</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/40026924/" target="_blank" rel="noopener">40026924</a>&#160;<a class="footnote-backref" href="#fnref-horimukai2025" title="Jump back to footnote 35 in the text">↩</a><a class="footnote-backref" href="#fnref2-horimukai2025" title="Jump back to footnote 35 in the text">↩</a></p>
+</li>
+<li id="fn-ahmad2020">
+<p>Ahmad SF, Ansari MA, Nadeem A, et al. Upregulation of interleukin (IL)-31, a cytokine producing CXCR1 peripheral immune cells, contributes to the immune abnormalities of autism spectrum disorder. <em>J Neuroimmunol</em>. 2020;349:577430. doi:<a href="https://doi.org/10.1016/j.jneuroim.2020.577430" target="_blank" rel="noopener">10.1016/j.jneuroim.2020.577430</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/33130460/" target="_blank" rel="noopener">33130460</a>&#160;<a class="footnote-backref" href="#fnref-ahmad2020" title="Jump back to footnote 36 in the text">↩</a><a class="footnote-backref" href="#fnref2-ahmad2020" title="Jump back to footnote 36 in the text">↩</a><a class="footnote-backref" href="#fnref3-ahmad2020" title="Jump back to footnote 36 in the text">↩</a></p>
+</li>
+<li id="fn-shin2021">
+<p>Shin KO, Crumrine DA, Kim S, et al. Phenotypic overlap between atopic dermatitis and autism. <em>BMC Neurosci</em>. 2021;22(1):43. doi:<a href="https://doi.org/10.1186/s12868-021-00645-0" target="_blank" rel="noopener">10.1186/s12868-021-00645-0</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/34157971/" target="_blank" rel="noopener">34157971</a>&#160;<a class="footnote-backref" href="#fnref-shin2021" title="Jump back to footnote 37 in the text">↩</a></p>
+</li>
+<li id="fn-park2018">
+<p>Park G, Jung YS, Park MK, Yang CH, Kim YU. Melatonin inhibits attention-deficit/hyperactivity disorder caused by atopic dermatitis-induced psychological stress in an NC/Nga atopic-like mouse model. <em>Sci Rep</em>. 2018;8(1):14981. doi:<a href="https://doi.org/10.1038/s41598-018-33317-x" target="_blank" rel="noopener">10.1038/s41598-018-33317-x</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/30297827/" target="_blank" rel="noopener">30297827</a>&#160;<a class="footnote-backref" href="#fnref-park2018" title="Jump back to footnote 38 in the text">↩</a></p>
+</li>
+<li id="fn-zhang2026">
+<p>Zhang Z, Li H, Yang J, et al. Interleukin-17 plays a crucial role in atopic Dermatitis-Associated Blood-Brain barrier disruption and cognitive impairment. <em>Brain Behav Immun</em>. 2026;136:106564. doi:<a href="https://doi.org/10.1016/j.bbi.2026.106564" target="_blank" rel="noopener">10.1016/j.bbi.2026.106564</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41895669/" target="_blank" rel="noopener">41895669</a>&#160;<a class="footnote-backref" href="#fnref-zhang2026" title="Jump back to footnote 39 in the text">↩</a></p>
+</li>
+<li id="fn-matsuda2026">
+<p>Matsuda K, Muko R, Moon C, et al. Blood IL-6 is a critical trigger of depressive symptoms in a mouse model for human atopic dermatitis. <em>Transl Psychiatry</em>. 2026;16(1):439. doi:<a href="https://doi.org/10.1038/s41398-026-04211-2" target="_blank" rel="noopener">10.1038/s41398-026-04211-2</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42321187/" target="_blank" rel="noopener">42321187</a>&#160;<a class="footnote-backref" href="#fnref-matsuda2026" title="Jump back to footnote 40 in the text">↩</a></p>
+</li>
+<li id="fn-ng2023">
+<p>Ng W, Loh M, Yew YW. Investigating causal relationships between genetically determined increased risk of attention-deficit/hyperactivity disorder (ADHD) and atopic dermatitis (AD): A Mendelian randomization analysis. <em>Exp Dermatol</em>. 2023;32(9):1468-1475. doi:<a href="https://doi.org/10.1111/exd.14851" target="_blank" rel="noopener">10.1111/exd.14851</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/37317926/" target="_blank" rel="noopener">37317926</a>&#160;<a class="footnote-backref" href="#fnref-ng2023" title="Jump back to footnote 41 in the text">↩</a><a class="footnote-backref" href="#fnref2-ng2023" title="Jump back to footnote 41 in the text">↩</a><a class="footnote-backref" href="#fnref3-ng2023" title="Jump back to footnote 41 in the text">↩</a></p>
+</li>
+<li id="fn-cao2024">
+<p>Cao S, Zhang Z, Liu L, et al. Causal relationships between atopic dermatitis and psychiatric disorders: a bidirectional two-sample Mendelian randomization study. <em>BMC Psychiatry</em>. 2024;24(1):16. doi:<a href="https://doi.org/10.1186/s12888-023-05478-1" target="_blank" rel="noopener">10.1186/s12888-023-05478-1</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38172785/" target="_blank" rel="noopener">38172785</a>&#160;<a class="footnote-backref" href="#fnref-cao2024" title="Jump back to footnote 42 in the text">↩</a><a class="footnote-backref" href="#fnref2-cao2024" title="Jump back to footnote 42 in the text">↩</a><a class="footnote-backref" href="#fnref3-cao2024" title="Jump back to footnote 42 in the text">↩</a><a class="footnote-backref" href="#fnref4-cao2024" title="Jump back to footnote 42 in the text">↩</a></p>
+</li>
+<li id="fn-wu2025">
+<p>Wu Z, Wu C, Chen X, Qian Q, Yao Z. Bidirectional Relationship Between Atopic Dermatitis and Psychiatric Comorbidities in Individuals of European Ancestry: A Mendelian Randomization Study. <em>Acta Derm Venereol</em>. 2025;105:adv43133. doi:<a href="https://doi.org/10.2340/actadv.v105.43133" target="_blank" rel="noopener">10.2340/actadv.v105.43133</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/40375535/" target="_blank" rel="noopener">40375535</a>&#160;<a class="footnote-backref" href="#fnref-wu2025" title="Jump back to footnote 43 in the text">↩</a><a class="footnote-backref" href="#fnref2-wu2025" title="Jump back to footnote 43 in the text">↩</a><a class="footnote-backref" href="#fnref3-wu2025" title="Jump back to footnote 43 in the text">↩</a></p>
+</li>
+<li id="fn-antonatos2025">
+<p>Antonatos C, Pontikas A, Akritidis A, et al. A genome-wide pleiotropy study between atopic dermatitis and neuropsychiatric disorders. <em>Hum Genomics</em>. 2025;19(1):86. doi:<a href="https://doi.org/10.1186/s40246-025-00801-1" target="_blank" rel="noopener">10.1186/s40246-025-00801-1</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/40713851/" target="_blank" rel="noopener">40713851</a>&#160;<a class="footnote-backref" href="#fnref-antonatos2025" title="Jump back to footnote 44 in the text">↩</a><a class="footnote-backref" href="#fnref2-antonatos2025" title="Jump back to footnote 44 in the text">↩</a><a class="footnote-backref" href="#fnref3-antonatos2025" title="Jump back to footnote 44 in the text">↩</a></p>
+</li>
+<li id="fn-tsai2024">
+<p>Tsai SY, Gaffin JM, Hawryluk EB, et al. Evaluation of dupilumab on the disease burden in children and adolescents with atopic dermatitis: A population-based cohort study. <em>Allergy</em>. 2024;79(10):2748-2758. doi:<a href="https://doi.org/10.1111/all.16265" target="_blank" rel="noopener">10.1111/all.16265</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39166365/" target="_blank" rel="noopener">39166365</a>&#160;<a class="footnote-backref" href="#fnref-tsai2024" title="Jump back to footnote 45 in the text">↩</a></p>
+</li>
+<li id="fn-lin2025">
+<p>Lin TL, Fan YH, Fan KS, Juan CK, Chen YJ, Wu CY. Dupilumab impact on psychiatric and sleep disorder risk reduction in atopic dermatitis: A population-based cohort study. <em>Ann Allergy Asthma Immunol</em>. 2025;134(3):333-340.e6. doi:<a href="https://doi.org/10.1016/j.anai.2024.11.016" target="_blank" rel="noopener">10.1016/j.anai.2024.11.016</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39613228/" target="_blank" rel="noopener">39613228</a>&#160;<a class="footnote-backref" href="#fnref-lin2025" title="Jump back to footnote 46 in the text">↩</a></p>
+</li>
+<li id="fn-chang2022">
+<p>Chang SJ, Kuo HC, Chou WJ, Tsai CS, Lee SY, Wang LJ. Cytokine Levels and Neuropsychological Function among Patients with Attention-Deficit/Hyperactivity Disorder and Atopic Diseases. <em>J Pers Med</em>. 2022;12(7):1155. doi:<a href="https://doi.org/10.3390/jpm12071155" target="_blank" rel="noopener">10.3390/jpm12071155</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/35887652/" target="_blank" rel="noopener">35887652</a>&#160;<a class="footnote-backref" href="#fnref-chang2022" title="Jump back to footnote 47 in the text">↩</a><a class="footnote-backref" href="#fnref2-chang2022" title="Jump back to footnote 47 in the text">↩</a><a class="footnote-backref" href="#fnref3-chang2022" title="Jump back to footnote 47 in the text">↩</a></p>
+</li>
+<li id="fn-kabashima2018">
+<p>Kabashima K, Furue M, Hanifin JM, et al. Nemolizumab in patients with moderate-to-severe atopic dermatitis: Randomized, phase II, long-term extension study. <em>J Allergy Clin Immunol</em>. 2018;142(4):1121-1130.e7. doi:<a href="https://doi.org/10.1016/j.jaci.2018.03.018" target="_blank" rel="noopener">10.1016/j.jaci.2018.03.018</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/29753033/" target="_blank" rel="noopener">29753033</a>&#160;<a class="footnote-backref" href="#fnref-kabashima2018" title="Jump back to footnote 48 in the text">↩</a><a class="footnote-backref" href="#fnref2-kabashima2018" title="Jump back to footnote 48 in the text">↩</a></p>
+</li>
+<li id="fn-igarashi2025">
+<p>Igarashi A, Katsunuma T, Nagano Y, Komazaki H. Long-term (68 weeks) administration of nemolizumab in paediatric patients aged 6-12 years with atopic dermatitis with moderate-to-severe pruritus: efficacy and safety data from a phase III study. <em>Br J Dermatol</em>. 2025;192(5):837-844. doi:<a href="https://doi.org/10.1093/bjd/ljae458" target="_blank" rel="noopener">10.1093/bjd/ljae458</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39607831/" target="_blank" rel="noopener">39607831</a>&#160;<a class="footnote-backref" href="#fnref-igarashi2025" title="Jump back to footnote 49 in the text">↩</a><a class="footnote-backref" href="#fnref2-igarashi2025" title="Jump back to footnote 49 in the text">↩</a></p>
+</li>
+<li id="fn-chen2025">
+<p>Chen M, Ke C, Huang Y. Disproportionality Analysis of Nemolizumab in Patients with Atopic Dermatitis: A Real-World Pharmacovigilance Study. <em>Dermatitis</em>. 2025（オンライン先行公開、2025-11-18）. doi:<a href="https://doi.org/10.1177/17103568251395743" target="_blank" rel="noopener">10.1177/17103568251395743</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/41253388/" target="_blank" rel="noopener">41253388</a>&#160;<a class="footnote-backref" href="#fnref-chen2025" title="Jump back to footnote 50 in the text">↩</a><a class="footnote-backref" href="#fnref2-chen2025" title="Jump back to footnote 50 in the text">↩</a></p>
+</li>
+<li id="fn-katagiri2025">
+<p>Katagiri R, Matsuo S, Ikegami H, et al. Pre- and Postnatal Development Study of Nemolizumab, a Humanized Anti-Interleukin-31 Receptor A Monoclonal Antibody, in Cynomolgus Monkey. <em>Birth Defects Res</em>. 2025;117(2):e2442. doi:<a href="https://doi.org/10.1002/bdr2.2442" target="_blank" rel="noopener">10.1002/bdr2.2442</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/39868832/" target="_blank" rel="noopener">39868832</a>&#160;<a class="footnote-backref" href="#fnref-katagiri2025" title="Jump back to footnote 51 in the text">↩</a><a class="footnote-backref" href="#fnref2-katagiri2025" title="Jump back to footnote 51 in the text">↩</a></p>
+</li>
+<li id="fn-tsilioni2015">
+<p>Tsilioni I, Taliou A, Francis K, Theoharides TC. Children with autism spectrum disorders, who improved with a luteolin-containing dietary formulation, show reduced serum levels of TNF and IL-6. <em>Transl Psychiatry</em>. 2015;5(9):e647. doi:<a href="https://doi.org/10.1038/tp.2015.142" target="_blank" rel="noopener">10.1038/tp.2015.142</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/26418275/" target="_blank" rel="noopener">26418275</a>&#160;<a class="footnote-backref" href="#fnref-tsilioni2015" title="Jump back to footnote 52 in the text">↩</a><a class="footnote-backref" href="#fnref2-tsilioni2015" title="Jump back to footnote 52 in the text">↩</a><a class="footnote-backref" href="#fnref3-tsilioni2015" title="Jump back to footnote 52 in the text">↩</a></p>
+</li>
+<li id="fn-ban2008">
+<p>Ban JY, Kim SK, Kim HJ, et al. Association between Interleukin 31 Receptor A Gene Polymorphism and Schizophrenia in Korean Population. <em>Korean J Physiol Pharmacol</em>. 2008;12(4):205-209. doi:<a href="https://doi.org/10.4196/kjpp.2008.12.4.205" target="_blank" rel="noopener">10.4196/kjpp.2008.12.4.205</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/19967057/" target="_blank" rel="noopener">19967057</a>&#160;<a class="footnote-backref" href="#fnref-ban2008" title="Jump back to footnote 53 in the text">↩</a><a class="footnote-backref" href="#fnref2-ban2008" title="Jump back to footnote 53 in the text">↩</a></p>
+</li>
+</ol>
+</div>
+<hr />
+<h2>7. その他の関連総説（本文では引用していない参考文献）</h2>
+<ul>
+<li>Ma X, Chen Z, Anstey A, Wan P, Deng D. The Interplay Between Pediatric Atopic Dermatitis and Neurodevelopmental Disorders: Emerging Evidence, Mechanistic Insights, and Clinical Implications. <em>Int J Mol Sci</em>. 2026;27(20):9270. doi:<a href="https://doi.org/10.3390/ijms27209270" target="_blank" rel="noopener">10.3390/ijms27209270</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42942038/" target="_blank" rel="noopener">42942038</a></li>
+<li>Zhao Q, Liang Y, Liu Y, et al. Atopic dermatitis and attention-deficit/hyperactivity disorder comorbidity in children and adolescents: Epidemiology, mechanisms, and clinical management. <em>Pediatr Investig</em>. 2026（オンライン先行公開）. doi:<a href="https://doi.org/10.1002/ped4.70083" target="_blank" rel="noopener">10.1002/ped4.70083</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42668711/" target="_blank" rel="noopener">42668711</a></li>
+<li>Zhou Y, Sun Y, Hu W, et al. The potential of targeted IL-4 therapy for the comorbidity of atopic dermatitis and attention-deficit/hyperactivity disorder in children via the skin-brain axis. <em>Front Allergy</em>. 2026;7:1887240. doi:<a href="https://doi.org/10.3389/falgy.2026.1887240" target="_blank" rel="noopener">10.3389/falgy.2026.1887240</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/42500597/" target="_blank" rel="noopener">42500597</a></li>
+<li>Artusa S, Mazzuca G, Piacentini G, et al. Paediatric Atopic Dermatitis: The Unexpected Impact on Life with a Specific Look at the Molecular Level. <em>Int J Mol Sci</em>. 2024;25(9):4778. doi:<a href="https://doi.org/10.3390/ijms25094778" target="_blank" rel="noopener">10.3390/ijms25094778</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/38731996/" target="_blank" rel="noopener">38731996</a>（IL-31を含むサイトカインと、睡眠・注意・学習への影響を論じた総説）</li>
+<li>Hale G, et al. What's new in atopic eczema? An analysis of systematic reviews published in 2017. Part 2. <em>Clin Exp Dermatol</em>. 2019. doi:<a href="https://doi.org/10.1111/ced.14075" target="_blank" rel="noopener">10.1111/ced.14075</a> / PMID: <a href="https://pubmed.ncbi.nlm.nih.gov/31502320/" target="_blank" rel="noopener">31502320</a>（<code>IL-31 AND ADHD</code> 検索でヒットした総説）</li>
+</ul>
+<hr />
+<h2>8. 敵対的レビューの記録</h2>
+<p>初稿を書いた後、別のエージェントに敵対的レビューを依頼しました。依頼内容は、全ての引用を PubMed と Crossref で照合すること、主張が抄録と一致しているか確認すること、見落とした論文を探すことです。結果と対応は次のとおりです。</p>
+<p><strong>書誌事項</strong>
+- 50件のPMIDと49件のDOIを照合しました。著者・年・雑誌・巻号・頁・タイトル・PMIDとDOIの組み合わせに誤りはありませんでした。
+- Camfferman 2010 は DOI が登録されていないため、照合の対象外です。
+- 細かな表記の違い（Crossrefはオンライン公開年を記録しているなど）はありましたが、誤りではありません。</p>
+<p><strong>指摘を受けて修正した点</strong></p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>重大度</th>
+<th>指摘</th>
+<th>対応</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>大</td>
+<td>ASD×IL-31は「唯一の原著」ではない。Tsilioni 2015 で、ASD児の血清IL-31は対照と差がなかった</td>
+<td>Tsilioni 2015 を追加し、「結果が矛盾している」と書き直した</td>
+</tr>
+<tr>
+<td>2</td>
+<td>大</td>
+<td>Ahmad 2020 を「小規模」と書いたが、抄録に症例数がない。因果を示す言い回しも過大</td>
+<td>「小規模」を削除。横断研究で表現量の比較のみ、と明記</td>
+</tr>
+<tr>
+<td>3</td>
+<td>大</td>
+<td>睡眠改善の根拠に、抄録に睡眠データがない Ruzicka 2017 と Igarashi 2023 を挙げていた</td>
+<td>Kabashima 2018 に差し替え。ISIは副次評価項目である点も追記</td>
+</tr>
+<tr>
+<td>4</td>
+<td>大</td>
+<td>Schmitt 2018 で、かゆみ・睡眠のVASも関連がなかったことを省いていた。「鎮静性」は抄録にない</td>
+<td>結果を全部書き、「鎮静性」を削除。代わりの指標である可能性も追記</td>
+</tr>
+<tr>
+<td>5</td>
+<td>大</td>
+<td>睡眠障害がある群で「だけ」関連が強まる、は言い過ぎ。Romanos 2010 はサブグループ解析</td>
+<td>「より強く」に修正。CI・サブグループ・Strom 2016 の軽症〜中等症での OR を明記</td>
+</tr>
+<tr>
+<td>6</td>
+<td>大</td>
+<td>Cao 2024 の解釈が不正確。Antonatos 2025 のMR結果を集計から漏らしていた</td>
+<td>解釈を修正し、Antonatos 2025 のMR結果を追加</td>
+</tr>
+<tr>
+<td>7</td>
+<td>大</td>
+<td>JAK-STAT3 と IL-31 を結びつけたのは推測の行き過ぎ</td>
+<td>削除し、STAT3は多くのサイトカインに共通する経路だと明記</td>
+</tr>
+<tr>
+<td>8</td>
+<td>大</td>
+<td>中枢作用の矢印。Horimukai 2025 は逆方向の所見で、ネモリズマブの脳移行も検討していない</td>
+<td>「方向も含めて不明」として図を書き直し、陰性の安全性試験も追加</td>
+</tr>
+<tr>
+<td>9</td>
+<td>大</td>
+<td>Raap 2012 を「かゆみ → 睡眠」の矢印に置いたのは自己矛盾</td>
+<td>図の位置を変更し、外因性AD 60人のサブグループであることを明記</td>
+</tr>
+<tr>
+<td>10</td>
+<td>大</td>
+<td>Paller 2024 は睡眠 → 注意の段階への反証なのに、図で扱っていなかった</td>
+<td>図と本文に反証として明記。研究の限界も追記</td>
+</tr>
+<tr>
+<td>11–16</td>
+<td>小</td>
+<td>ORの範囲、Xie 2019 の抄録の文言、検出バイアスの出典、Camfferman 2010 の「媒介」、Matsuo 2021・Kunimura 2021・Park 2018・Sidbury 2022・Tsai 2024 の表現、<code>IL-31 AND ADHD</code> のヒット内容</td>
+<td>それぞれ修正</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>見落としとして追加した論文:</strong> Tsilioni 2015、Kabashima 2018、Igarashi 2025、Chen 2025（FAERS）、Katagiri 2025、Chang 2022、Ban 2008</p>
+<p><strong>参照したが本文には加えなかった論文</strong></p>
+<p>小児の実臨床報告や症例報告などです。いずれも抄録がないか、テーマとの関係が間接的なため加えませんでした。</p>
+<ul>
+<li>Fujita 2026（PMID 42282925、抄録なし）</li>
+<li>Sakai 2026（PMID 42482493）</li>
+<li>Hagino 2026（PMID 42556738）</li>
+<li>Takahashi 2026（PMID 41273031）</li>
+<li>Mima 2026（PMID 42541278）</li>
+<li>Andoh 2026（PMID 42927937）</li>
+<li>Bando 2006（PMID 16926070）</li>
+<li>Bain 2020（PMID 30980732）</li>
+<li>Romantowski 2025（PMID 39859245：肥満細胞症で、血清IL-31と認知・抑うつ尺度の関連がなかった）</li>
+</ul>
+
+</main>
+</div>
